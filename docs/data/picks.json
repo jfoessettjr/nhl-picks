@@ -1,87 +1,16 @@
 {
-  "generated_at": "2026-11-28T20:03:46.304233Z",
+  "generated_at": "2026-11-29T20:31:24.388047Z",
   "dates": [
-    "2026-11-28",
     "2026-11-29",
     "2026-11-30",
     "2026-12-01",
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06"
   ],
   "by_date": {
-    "2026-11-28": {
-      "picks": [
-        {
-          "gamePk": 2026020422,
-          "home_name": "St. Louis",
-          "away_name": "Washington",
-          "home_elo": 1542.178114793043,
-          "away_elo": 1446.8424706368567,
-          "pick_name": "St. Louis",
-          "win_prob": 0.7541980332099092,
-          "factors": "HomeAdv 64 + wOppAdj form +40/-40 + Rest -15/-15",
-          "why": {
-            "base": 0.6137777937206186,
-            "home_ice_pp": 6.89891044773201,
-            "form_pp": 7.1431135011970515,
-            "fatigue_pp": 0.0,
-            "final": 0.7541980332099092
-          },
-          "form_home": "+40",
-          "form_away": "-40",
-          "fat_home": "-15",
-          "fat_away": "-15",
-          "home_adv": 64.46577677636019
-        },
-        {
-          "gamePk": 2026020425,
-          "home_name": "Colorado",
-          "away_name": "San Jose",
-          "home_elo": 1580.3556885524915,
-          "away_elo": 1424.4752093003729,
-          "pick_name": "Colorado",
-          "win_prob": 0.738690408379556,
-          "factors": "HomeAdv 65 + wOppAdj form +40/+40 + Rest -15/-15",
-          "why": {
-            "base": 0.6788387126546332,
-            "home_ice_pp": 5.985169572492277,
-            "form_pp": 0.0,
-            "fatigue_pp": 0.0,
-            "final": 0.738690408379556
-          },
-          "form_home": "+40",
-          "form_away": "+40",
-          "fat_home": "-15",
-          "fat_away": "-15",
-          "home_adv": 64.8116517058833
-        },
-        {
-          "gamePk": 2026020416,
-          "home_name": "Florida",
-          "away_name": "Tampa Bay",
-          "home_elo": 1543.205126097374,
-          "away_elo": 1524.7626804520537,
-          "pick_name": "Florida",
-          "win_prob": 0.6811891619106272,
-          "factors": "HomeAdv 60 + wOppAdj form +40/-40 + Rest -15/-15",
-          "why": {
-            "base": 0.5225385261973038,
-            "home_ice_pp": 7.1561891775560715,
-            "form_pp": 8.708874393776266,
-            "fatigue_pp": 0.0,
-            "final": 0.6811891619106272
-          },
-          "form_home": "+40",
-          "form_away": "-40",
-          "fat_home": "-15",
-          "fat_away": "-15",
-          "home_adv": 59.779618347574754
-        }
-      ],
-      "build_note": "updated 15 finals"
-    },
     "2026-11-29": {
       "picks": [
         {
@@ -92,7 +21,7 @@
           "away_elo": 1327.1289499758504,
           "pick_name": "Boston",
           "win_prob": 0.7391277258292877,
-          "factors": "HomeAdv 48 + wOppAdj form -40/-40 + Rest -15/-15",
+          "factors": "HomeAdv 48 + wOppAdj form +0/+0 + Rest +0/+0",
           "why": {
             "base": 0.6956324507320895,
             "home_ice_pp": 4.349527509719819,
@@ -100,10 +29,10 @@
             "fatigue_pp": 0.0,
             "final": 0.7391277258292877
           },
-          "form_home": "-40",
-          "form_away": "-40",
-          "fat_home": "-15",
-          "fat_away": "-15",
+          "form_home": "+0",
+          "form_away": "+0",
+          "fat_home": "+0",
+          "fat_away": "+0",
           "home_adv": 48.29379739661199
         },
         {
@@ -113,94 +42,94 @@
           "home_elo": 1446.071043913332,
           "away_elo": 1638.737561118001,
           "pick_name": "Minnesota",
-          "win_prob": 0.5704622723143269,
-          "factors": "Road pick vs HomeAdv 55 + wOppAdj form -40/+40 + Rest -15/-15",
+          "win_prob": 0.6606035718461765,
+          "factors": "Road pick vs HomeAdv 55 + wOppAdj form +0/+0 + Rest +0/+0",
           "why": {
             "base": 0.7141635455765404,
             "home_ice_pp": -5.355997373036386,
-            "form_pp": -9.014129953184968,
+            "form_pp": -0.0,
             "fatigue_pp": -0.0,
-            "final": 0.5704622723143269
+            "final": 0.6606035718461765
+          },
+          "form_home": "+0",
+          "form_away": "+0",
+          "fat_home": "+0",
+          "fat_away": "+0",
+          "home_adv": 54.52726391451011
+        }
+      ],
+      "build_note": "updated 13 finals"
+    },
+    "2026-11-30": {
+      "picks": [
+        {
+          "gamePk": 2026020430,
+          "home_name": "Nashville",
+          "away_name": "Ottawa",
+          "home_elo": 1561.0532668323988,
+          "away_elo": 1553.208361528849,
+          "pick_name": "Nashville",
+          "win_prob": 0.6664460707571402,
+          "factors": "HomeAdv 56 + wOppAdj form +40/-40 + Rest -15/-15",
+          "why": {
+            "base": 0.5095946368221936,
+            "home_ice_pp": 6.751871488777983,
+            "form_pp": 8.933271904716678,
+            "fatigue_pp": 0.0,
+            "final": 0.6664460707571402
           },
           "form_home": "+40",
           "form_away": "-40",
           "fat_home": "-15",
           "fat_away": "-15",
-          "home_adv": 54.52726391451011
-        }
-      ],
-      "build_note": "updated 15 finals"
-    },
-    "2026-11-30": {
-      "picks": [
+          "home_adv": 55.90069821445601
+        },
         {
           "gamePk": 2026020431,
           "home_name": "New York",
           "away_name": "Carolina",
-          "home_elo": 1497.0276781721752,
-          "away_elo": 1671.9410865723696,
+          "home_elo": 1503.5357951204694,
+          "away_elo": 1676.7215876290488,
           "pick_name": "Carolina",
-          "win_prob": 0.6879257439058304,
-          "factors": "Road pick vs HomeAdv 65 + wOppAdj form +0/-40 + Rest +0/-15",
+          "win_prob": 0.6266631690962035,
+          "factors": "Road pick vs HomeAdv 66 + wOppAdj form +40/+40 + Rest -15/-15",
           "why": {
-            "base": 0.6975481682848905,
-            "home_ice_pp": -6.730317235432026,
-            "form_pp": 4.264183914078168,
-            "fatigue_pp": 1.5038908834478448,
-            "final": 0.6879257439058304
-          },
-          "form_home": "-40",
-          "form_away": "+0",
-          "fat_home": "-15",
-          "fat_away": "+0",
-          "home_adv": 64.9040218596767
-        },
-        {
-          "gamePk": 2026020434,
-          "home_name": "Winnipeg",
-          "away_name": "Chicago",
-          "home_elo": 1544.7714167666877,
-          "away_elo": 1446.071043913332,
-          "pick_name": "Winnipeg",
-          "win_prob": 0.674951778423497,
-          "factors": "HomeAdv 53 + wOppAdj form +40/+40 + Rest -15/-15",
-          "why": {
-            "base": 0.6175887066738395,
-            "home_ice_pp": 5.736307174965749,
-            "form_pp": 0.0,
-            "fatigue_pp": 0.0,
-            "final": 0.674951778423497
+            "base": 0.6958876344823058,
+            "home_ice_pp": -6.922446538610233,
+            "form_pp": -0.0,
+            "fatigue_pp": -0.0,
+            "final": 0.6266631690962035
           },
           "form_home": "+40",
           "form_away": "+40",
           "fat_home": "-15",
           "fat_away": "-15",
-          "home_adv": 53.33665714167274
+          "home_adv": 66.39894536906947
         },
         {
-          "gamePk": 2026020432,
-          "home_name": "Pittsburgh",
-          "away_name": "Columbus",
-          "home_elo": 1403.6318754107765,
-          "away_elo": 1406.5652424841167,
-          "pick_name": "Pittsburgh",
-          "win_prob": 0.6422872359089685,
-          "factors": "HomeAdv 44 + wOppAdj form +40/-40 + Rest -15/-15",
+          "gamePk": 2026020434,
+          "home_name": "Winnipeg",
+          "away_name": "Chicago",
+          "home_elo": 1537.9635238217186,
+          "away_elo": 1446.071043913332,
+          "pick_name": "Winnipeg",
+          "win_prob": 0.6079564693713951,
+          "factors": "HomeAdv 53 + wOppAdj form -40/+0 + Rest -15/+0",
           "why": {
-            "base": 0.496411848881656,
-            "home_ice_pp": 5.348935257667375,
-            "form_pp": 9.238603445063875,
-            "fatigue_pp": 0.0,
-            "final": 0.6422872359089685
+            "base": 0.6098575391042496,
+            "home_ice_pp": 5.812234369643798,
+            "form_pp": -4.305524313962672,
+            "fatigue_pp": -1.6968170289665685,
+            "final": 0.6079564693713951
           },
-          "form_home": "+40",
-          "form_away": "-40",
+          "form_home": "-40",
+          "form_away": "+0",
           "fat_home": "-15",
-          "fat_away": "-15",
-          "home_adv": 43.91640516218836
+          "fat_away": "+0",
+          "home_adv": 53.33665714167274
         }
       ],
-      "build_note": "updated 15 finals"
+      "build_note": "updated 13 finals"
     },
     "2026-12-01": {
       "picks": [
@@ -208,70 +137,70 @@
           "gamePk": 2026020437,
           "home_name": "New Jersey",
           "away_name": "San Jose",
-          "home_elo": 1575.0636514303778,
-          "away_elo": 1424.4752093003729,
+          "home_elo": 1581.871544375347,
+          "away_elo": 1416.7428344673076,
           "pick_name": "New Jersey",
-          "win_prob": 0.7345136510052749,
-          "factors": "HomeAdv 65 + wOppAdj form +40/+40 + Rest -15/-15",
+          "win_prob": 0.803865019371246,
+          "factors": "HomeAdv 67 + wOppAdj form +40/-40 + Rest -15/-15",
           "why": {
-            "base": 0.6734775484384009,
-            "home_ice_pp": 6.103610256687397,
-            "form_pp": 0.0,
+            "base": 0.6880431494396679,
+            "home_ice_pp": 5.974240357978122,
+            "form_pp": 5.607946635179683,
             "fatigue_pp": 0.0,
-            "final": 0.7345136510052749
+            "final": 0.803865019371246
           },
           "form_home": "+40",
-          "form_away": "+40",
+          "form_away": "-40",
           "fat_home": "-15",
           "fat_away": "-15",
-          "home_adv": 65.15553042770566
+          "home_adv": 66.62230341764482
         },
         {
           "gamePk": 2026020439,
           "home_name": "Washington",
           "away_name": "Vancouver",
-          "home_elo": 1446.8424706368567,
+          "home_elo": 1472.717379426464,
           "away_elo": 1327.1289499758504,
           "pick_name": "Washington",
-          "win_prob": 0.6933919331954292,
-          "factors": "HomeAdv 51 + wOppAdj form -40/-40 + Rest -15/-15",
+          "win_prob": 0.7393484698596029,
+          "factors": "HomeAdv 51 + wOppAdj form +40/+0 + Rest -15/+0",
           "why": {
-            "base": 0.6409066814585256,
-            "home_ice_pp": 5.248525173690366,
-            "form_pp": 0.0,
-            "fatigue_pp": 0.0,
-            "final": 0.6933919331954292
+            "base": 0.6683505756857211,
+            "home_ice_pp": 4.927304823650925,
+            "form_pp": 3.394920291383363,
+            "fatigue_pp": -1.222435697646107,
+            "final": 0.7393484698596029
           },
-          "form_home": "-40",
-          "form_away": "-40",
+          "form_home": "+40",
+          "form_away": "+0",
           "fat_home": "-15",
-          "fat_away": "-15",
+          "fat_away": "+0",
           "home_adv": 50.89053296252925
         },
         {
-          "gamePk": 2026020441,
-          "home_name": "Edmonton",
-          "away_name": "Buffalo",
-          "home_elo": 1566.5292758887085,
-          "away_elo": 1467.6161599905768,
-          "pick_name": "Edmonton",
-          "win_prob": 0.664986343913663,
-          "factors": "HomeAdv 43 + wOppAdj form -40/-40 + Rest -15/-15",
+          "gamePk": 2026020443,
+          "home_name": "Anaheim",
+          "away_name": "Minnesota",
+          "home_elo": 1448.0218124068099,
+          "away_elo": 1638.737561118001,
+          "pick_name": "Minnesota",
+          "win_prob": 0.7247121367382073,
+          "factors": "Road pick vs HomeAdv 41 + wOppAdj form +0/-40 + Rest +0/-15",
           "why": {
-            "base": 0.617828981950215,
-            "home_ice_pp": 4.7157361963448,
-            "form_pp": 0.0,
-            "fatigue_pp": 0.0,
-            "final": 0.664986343913663
+            "base": 0.7123781841570387,
+            "home_ice_pp": -4.00867407087126,
+            "form_pp": 3.89013279899833,
+            "fatigue_pp": 1.3519365299897945,
+            "final": 0.7247121367382073
           },
           "form_home": "-40",
-          "form_away": "-40",
+          "form_away": "+0",
           "fat_home": "-15",
-          "fat_away": "-15",
-          "home_adv": 43.42520465656622
+          "fat_away": "+0",
+          "home_adv": 41.28921024620947
         }
       ],
-      "build_note": "updated 15 finals"
+      "build_note": "updated 13 finals"
     },
     "2026-12-02": {
       "picks": [
@@ -279,43 +208,43 @@
           "gamePk": 2026020446,
           "home_name": "St. Louis",
           "away_name": "Pittsburgh",
-          "home_elo": 1542.178114793043,
-          "away_elo": 1403.6318754107765,
+          "home_elo": 1516.3032060034357,
+          "away_elo": 1410.4533214013104,
           "pick_name": "St. Louis",
-          "win_prob": 0.7234628685781479,
-          "factors": "HomeAdv 64 + wOppAdj form +40/+40 + Rest -15/-15",
+          "win_prob": 0.6036140849432923,
+          "factors": "HomeAdv 61 + wOppAdj form -40/+40 + Rest -15/-15",
           "why": {
-            "base": 0.6610301349024883,
-            "home_ice_pp": 6.24327336756596,
-            "form_pp": 0.0,
+            "base": 0.6256179965294159,
+            "home_ice_pp": 6.371767807090578,
+            "form_pp": -8.572158965702936,
             "fatigue_pp": 0.0,
-            "final": 0.7234628685781479
+            "final": 0.6036140849432923
           },
-          "form_home": "+40",
+          "form_home": "-40",
           "form_away": "+40",
           "fat_home": "-15",
           "fat_away": "-15",
-          "home_adv": 64.46577677636019
+          "home_adv": 60.59487185093458
         },
         {
           "gamePk": 2026020445,
           "home_name": "Montr\u00e9al",
           "away_name": "Tampa Bay",
-          "home_elo": 1512.2927925123558,
-          "away_elo": 1524.7626804520537,
-          "pick_name": "Montr\u00e9al",
-          "win_prob": 0.5976632923104852,
-          "factors": "HomeAdv 39 + wOppAdj form +0/-40 + Rest +0/-15",
+          "home_elo": 1495.6054186132376,
+          "away_elo": 1536.2083860902937,
+          "pick_name": "Tampa Bay",
+          "win_prob": 0.5983017639441102,
+          "factors": "Road pick vs HomeAdv 39 + wOppAdj form +40/-40 + Rest -15/-15",
           "why": {
-            "base": 0.4847527768873942,
-            "home_ice_pp": 4.73462974324585,
-            "form_pp": 4.802127256843169,
-            "fatigue_pp": 1.7542945422200806,
-            "final": 0.5976632923104852
+            "base": 0.5494426314834954,
+            "home_ice_pp": -4.7189229018228085,
+            "form_pp": 9.604836147884294,
+            "fatigue_pp": -0.0,
+            "final": 0.5983017639441102
           },
-          "form_home": "+0",
-          "form_away": "-40",
-          "fat_home": "+0",
+          "form_home": "-40",
+          "form_away": "+40",
+          "fat_home": "-15",
           "fat_away": "-15",
           "home_adv": 38.76080384974982
         },
@@ -323,26 +252,26 @@
           "gamePk": 2026020447,
           "home_name": "Utah",
           "away_name": "Winnipeg",
-          "home_elo": 1503.0621380682346,
-          "away_elo": 1544.7714167666877,
+          "home_elo": 1487.198803182198,
+          "away_elo": 1537.9635238217186,
           "pick_name": "Utah",
-          "win_prob": 0.5143894006172842,
-          "factors": "HomeAdv 53 + wOppAdj form +40/+40 + Rest -15/-15",
+          "win_prob": 0.5033177810714984,
+          "factors": "HomeAdv 53 + wOppAdj form -40/-40 + Rest -15/-15",
           "why": {
-            "base": 0.4492228894491003,
-            "home_ice_pp": 6.516651116818389,
+            "base": 0.43834030576104527,
+            "home_ice_pp": 6.497747531045311,
             "form_pp": 0.0,
             "fatigue_pp": 0.0,
-            "final": 0.5143894006172842
+            "final": 0.5033177810714984
           },
-          "form_home": "+40",
-          "form_away": "+40",
+          "form_home": "-40",
+          "form_away": "-40",
           "fat_home": "-15",
           "fat_away": "-15",
           "home_adv": 53.47704681922122
         }
       ],
-      "build_note": "updated 15 finals"
+      "build_note": "updated 13 finals"
     },
     "2026-12-03": {
       "picks": [
@@ -350,94 +279,94 @@
           "gamePk": 2026020453,
           "home_name": "Carolina",
           "away_name": "Columbus",
-          "home_elo": 1671.9410865723696,
+          "home_elo": 1676.7215876290488,
           "away_elo": 1406.5652424841167,
           "pick_name": "Carolina",
-          "win_prob": 0.8404424223239702,
-          "factors": "HomeAdv 62 + wOppAdj form +0/-40 + Rest +0/-15",
+          "win_prob": 0.829322878519797,
+          "factors": "HomeAdv 64 + wOppAdj form +40/+0 + Rest -15/+0",
           "why": {
-            "base": 0.7734099180055902,
-            "home_ice_pp": 3.968446064744202,
-            "form_pp": 2.0541931569801997,
-            "fatigue_pp": 0.6806112101135908,
-            "final": 0.8404424223239702
+            "base": 0.7768072414821012,
+            "home_ice_pp": 3.959852151538057,
+            "form_pp": 2.000703351104205,
+            "fatigue_pp": -0.7089917988726824,
+            "final": 0.829322878519797
           },
-          "form_home": "+0",
-          "form_away": "-40",
-          "fat_home": "+0",
-          "fat_away": "-15",
-          "home_adv": 62.32815382439536
-        },
-        {
-          "gamePk": 2026020456,
-          "home_name": "Edmonton",
-          "away_name": "Washington",
-          "home_elo": 1566.5292758887085,
-          "away_elo": 1446.8424706368567,
-          "pick_name": "Edmonton",
-          "win_prob": 0.6860540783753619,
-          "factors": "HomeAdv 43 + wOppAdj form -40/-40 + Rest -15/-15",
-          "why": {
-            "base": 0.6408775933478502,
-            "home_ice_pp": 4.51764850275117,
-            "form_pp": 0.0,
-            "fatigue_pp": 0.0,
-            "final": 0.6860540783753619
-          },
-          "form_home": "-40",
-          "form_away": "-40",
+          "form_home": "+40",
+          "form_away": "+0",
           "fat_home": "-15",
-          "fat_away": "-15",
-          "home_adv": 43.42520465656622
+          "fat_away": "+0",
+          "home_adv": 63.54332655763067
         },
         {
-          "gamePk": 2026020457,
-          "home_name": "Seattle",
-          "away_name": "Dallas",
-          "home_elo": 1481.2932428540157,
-          "away_elo": 1507.4863559430146,
-          "pick_name": "Seattle",
-          "win_prob": 0.6257693086437338,
-          "factors": "HomeAdv 52 + wOppAdj form +40/-40 + Rest -15/-15",
+          "gamePk": 2026020451,
+          "home_name": "New York",
+          "away_name": "San Jose",
+          "home_elo": 1503.5357951204694,
+          "away_elo": 1416.7428344673076,
+          "pick_name": "New York",
+          "win_prob": 0.7489461805847382,
+          "factors": "HomeAdv 66 + wOppAdj form +40/-40 + Rest -15/-15",
           "why": {
-            "base": 0.46801988289005864,
-            "home_ice_pp": 6.370762328818941,
-            "form_pp": 9.404180246548577,
+            "base": 0.6040146103781937,
+            "home_ice_pp": 7.210886905547298,
+            "form_pp": 7.282270115107147,
             "fatigue_pp": 0.0,
-            "final": 0.6257693086437338
+            "final": 0.7489461805847382
           },
           "form_home": "+40",
           "form_away": "-40",
           "fat_home": "-15",
           "fat_away": "-15",
-          "home_adv": 52.17855125409129
+          "home_adv": 66.39894536906947
+        },
+        {
+          "gamePk": 2026020454,
+          "home_name": "Nashville",
+          "away_name": "Chicago",
+          "home_elo": 1561.0532668323988,
+          "away_elo": 1446.071043913332,
+          "pick_name": "Nashville",
+          "win_prob": 0.7170852173818455,
+          "factors": "HomeAdv 56 + wOppAdj form +40/+0 + Rest -15/+0",
+          "why": {
+            "base": 0.635732267567222,
+            "home_ice_pp": 5.793005742001222,
+            "form_pp": 3.668366893980779,
+            "fatigue_pp": -1.3260776545196529,
+            "final": 0.7170852173818455
+          },
+          "form_home": "+40",
+          "form_away": "+0",
+          "fat_home": "-15",
+          "fat_away": "+0",
+          "home_adv": 55.90069821445601
         }
       ],
-      "build_note": "updated 15 finals"
+      "build_note": "updated 13 finals"
     },
     "2026-12-04": {
       "picks": [
         {
-          "gamePk": 2026020461,
-          "home_name": "St. Louis",
-          "away_name": "Chicago",
-          "home_elo": 1542.178114793043,
-          "away_elo": 1446.071043913332,
-          "pick_name": "St. Louis",
-          "win_prob": 0.6835352971941474,
-          "factors": "HomeAdv 64 + wOppAdj form +40/+40 + Rest -15/-15",
+          "gamePk": 2026020460,
+          "home_name": "New York",
+          "away_name": "San Jose",
+          "home_elo": 1508.5803641225925,
+          "away_elo": 1416.7428344673076,
+          "pick_name": "New York",
+          "win_prob": 0.7367291673867944,
+          "factors": "HomeAdv 47 + wOppAdj form +40/-40 + Rest -15/-15",
           "why": {
-            "base": 0.6146532872256659,
-            "home_ice_pp": 6.888200996848148,
-            "form_pp": 0.0,
+            "base": 0.6097948099742394,
+            "home_ice_pp": 5.103901454456839,
+            "form_pp": 7.58953428679866,
             "fatigue_pp": 0.0,
-            "final": 0.6835352971941474
+            "final": 0.7367291673867944
           },
           "form_home": "+40",
-          "form_away": "+40",
+          "form_away": "-40",
           "fat_home": "-15",
           "fat_away": "-15",
-          "home_adv": 64.46577677636019
+          "home_adv": 46.52136412444543
         },
         {
           "gamePk": 2026020462,
@@ -447,7 +376,7 @@
           "away_elo": 1467.6161599905768,
           "pick_name": "Buffalo",
           "win_prob": 0.6233058320703008,
-          "factors": "Road pick vs HomeAdv 37 + wOppAdj form -40/-40 + Rest -15/-15",
+          "factors": "Road pick vs HomeAdv 37 + wOppAdj form +0/+0 + Rest +0/+0",
           "why": {
             "base": 0.6630592525118124,
             "home_ice_pp": -3.9753420441511644,
@@ -455,36 +384,36 @@
             "fatigue_pp": -0.0,
             "final": 0.6233058320703008
           },
-          "form_home": "-40",
-          "form_away": "-40",
-          "fat_home": "-15",
-          "fat_away": "-15",
+          "form_home": "+0",
+          "form_away": "+0",
+          "fat_home": "+0",
+          "fat_away": "+0",
           "home_adv": 36.70482984944041
         },
         {
-          "gamePk": 2026020463,
-          "home_name": "Anaheim",
-          "away_name": "Seattle",
-          "home_elo": 1456.1021144320155,
-          "away_elo": 1481.2932428540157,
-          "pick_name": "Seattle",
-          "win_prob": 0.5772982532490409,
-          "factors": "Road pick vs HomeAdv 41 + wOppAdj form +40/-40 + Rest -15/-15",
+          "gamePk": 2026020461,
+          "home_name": "St. Louis",
+          "away_name": "Chicago",
+          "home_elo": 1516.3032060034357,
+          "away_elo": 1446.071043913332,
+          "pick_name": "St. Louis",
+          "win_prob": 0.591310112085432,
+          "factors": "HomeAdv 61 + wOppAdj form -40/+0 + Rest -15/+0",
           "why": {
-            "base": 0.5307611198604016,
-            "home_ice_pp": -5.043899184647765,
-            "form_pp": 9.697612523511683,
-            "fatigue_pp": -0.0,
-            "final": 0.5772982532490409
+            "base": 0.5847600097774116,
+            "home_ice_pp": 6.811589351407077,
+            "form_pp": -4.423554830297616,
+            "fatigue_pp": -1.7330242903074167,
+            "final": 0.591310112085432
           },
           "form_home": "-40",
-          "form_away": "+40",
+          "form_away": "+0",
           "fat_home": "-15",
-          "fat_away": "-15",
-          "home_adv": 41.28921024620947
+          "fat_away": "+0",
+          "home_adv": 60.59487185093458
         }
       ],
-      "build_note": "updated 15 finals"
+      "build_note": "updated 13 finals"
     },
     "2026-12-05": {
       "picks": [
@@ -492,70 +421,141 @@
           "gamePk": 2026020471,
           "home_name": "Carolina",
           "away_name": "Toronto",
-          "home_elo": 1671.9410865723696,
-          "away_elo": 1448.700269456016,
+          "home_elo": 1676.7215876290488,
+          "away_elo": 1441.8788234654821,
           "pick_name": "Carolina",
-          "win_prob": 0.7699326721534107,
-          "factors": "HomeAdv 62 + wOppAdj form +0/+40 + Rest +0/-15",
+          "win_prob": 0.838530819147218,
+          "factors": "HomeAdv 64 + wOppAdj form +40/-40 + Rest -15/-15",
           "why": {
-            "base": 0.7408159056376309,
-            "home_ice_pp": 4.653547943520664,
-            "form_pp": -2.866706399726837,
-            "fatigue_pp": 1.12483510778415,
-            "final": 0.7699326721534107
-          },
-          "form_home": "+0",
-          "form_away": "+40",
-          "fat_home": "+0",
-          "fat_away": "-15",
-          "home_adv": 62.32815382439536
-        },
-        {
-          "gamePk": 2026020466,
-          "home_name": "Nashville",
-          "away_name": "Columbus",
-          "home_elo": 1552.6065604552603,
-          "away_elo": 1406.5652424841167,
-          "pick_name": "Nashville",
-          "win_prob": 0.7225143121537364,
-          "factors": "HomeAdv 56 + wOppAdj form -40/-40 + Rest -15/-15",
-          "why": {
-            "base": 0.6688174019818207,
-            "home_ice_pp": 5.369691017191569,
-            "form_pp": 0.0,
+            "base": 0.7502690192043937,
+            "home_ice_pp": 4.538281628969887,
+            "form_pp": 4.287898365312548,
             "fatigue_pp": 0.0,
-            "final": 0.7225143121537364
-          },
-          "form_home": "-40",
-          "form_away": "-40",
-          "fat_home": "-15",
-          "fat_away": "-15",
-          "home_adv": 55.90069821445601
-        },
-        {
-          "gamePk": 2026020469,
-          "home_name": "Ottawa",
-          "away_name": "Tampa Bay",
-          "home_elo": 1557.9888625855283,
-          "away_elo": 1524.7626804520537,
-          "pick_name": "Ottawa",
-          "win_prob": 0.6941507884712464,
-          "factors": "HomeAdv 58 + wOppAdj form +40/-40 + Rest -15/-15",
-          "why": {
-            "base": 0.5405204192066351,
-            "home_ice_pp": 6.876013443670481,
-            "form_pp": 8.487023482790656,
-            "fatigue_pp": 0.0,
-            "final": 0.6941507884712464
+            "final": 0.838530819147218
           },
           "form_home": "+40",
           "form_away": "-40",
           "fat_home": "-15",
           "fat_away": "-15",
-          "home_adv": 58.1610317770076
+          "home_adv": 63.54332655763067
+        },
+        {
+          "gamePk": 2026020473,
+          "home_name": "Minnesota",
+          "away_name": "Philadelphia",
+          "home_elo": 1638.737561118001,
+          "away_elo": 1456.208399940041,
+          "pick_name": "Minnesota",
+          "win_prob": 0.7909923706843296,
+          "factors": "HomeAdv 54 + wOppAdj form +0/-40 + Rest +0/-15",
+          "why": {
+            "base": 0.7047765422816168,
+            "home_ice_pp": 4.650414103164535,
+            "form_pp": 2.9674327645142107,
+            "fatigue_pp": 1.0037359725925343,
+            "final": 0.7909923706843296
+          },
+          "form_home": "+0",
+          "form_away": "-40",
+          "fat_home": "+0",
+          "fat_away": "-15",
+          "home_adv": 53.58238697061684
+        },
+        {
+          "gamePk": 2026020466,
+          "home_name": "Nashville",
+          "away_name": "Columbus",
+          "home_elo": 1561.0532668323988,
+          "away_elo": 1406.5652424841167,
+          "pick_name": "Nashville",
+          "win_prob": 0.7507048731881405,
+          "factors": "HomeAdv 56 + wOppAdj form +40/+0 + Rest -15/+0",
+          "why": {
+            "base": 0.6774346408031349,
+            "home_ice_pp": 5.248407869579353,
+            "form_pp": 3.2445797772915785,
+            "fatigue_pp": -1.165964408370368,
+            "final": 0.7507048731881405
+          },
+          "form_home": "+40",
+          "form_away": "+0",
+          "fat_home": "-15",
+          "fat_away": "+0",
+          "home_adv": 55.90069821445601
         }
       ],
-      "build_note": "updated 15 finals"
+      "build_note": "updated 13 finals"
+    },
+    "2026-12-06": {
+      "picks": [
+        {
+          "gamePk": 2026020476,
+          "home_name": "Pittsburgh",
+          "away_name": "San Jose",
+          "home_elo": 1410.4533214013104,
+          "away_elo": 1416.7428344673076,
+          "pick_name": "Pittsburgh",
+          "win_prob": 0.6410790462698179,
+          "factors": "HomeAdv 46 + wOppAdj form +40/-40 + Rest -15/-15",
+          "why": {
+            "base": 0.4923072039502275,
+            "home_ice_pp": 5.625298302809384,
+            "form_pp": 9.251885929149662,
+            "fatigue_pp": 0.0,
+            "final": 0.6410790462698179
+          },
+          "form_home": "+40",
+          "form_away": "-40",
+          "fat_home": "-15",
+          "fat_away": "-15",
+          "home_adv": 46.1613667991451
+        },
+        {
+          "gamePk": 2026020479,
+          "home_name": "Chicago",
+          "away_name": "Edmonton",
+          "home_elo": 1446.071043913332,
+          "away_elo": 1572.3146496466672,
+          "pick_name": "Edmonton",
+          "win_prob": 0.6153440093386546,
+          "factors": "Road pick vs HomeAdv 55 + wOppAdj form +40/+0 + Rest -15/+0",
+          "why": {
+            "base": 0.6479716910993741,
+            "home_ice_pp": -6.146986679754962,
+            "form_pp": 4.563224083229178,
+            "fatigue_pp": -1.6790055795461667,
+            "final": 0.6153440093386546
+          },
+          "form_home": "+0",
+          "form_away": "+40",
+          "fat_home": "+0",
+          "fat_away": "-15",
+          "home_adv": 54.52726391451011
+        },
+        {
+          "gamePk": 2026020477,
+          "home_name": "St. Louis",
+          "away_name": "Nashville",
+          "home_elo": 1516.3032060034357,
+          "away_elo": 1561.0532668323988,
+          "pick_name": "Nashville",
+          "win_prob": 0.5775977780473155,
+          "factors": "Road pick vs HomeAdv 61 + wOppAdj form +40/-40 + Rest -15/-15",
+          "why": {
+            "base": 0.5544397233150993,
+            "home_ice_pp": -7.380843600346504,
+            "form_pp": 9.69664907356812,
+            "fatigue_pp": -0.0,
+            "final": 0.5775977780473155
+          },
+          "form_home": "-40",
+          "form_away": "+40",
+          "fat_home": "-15",
+          "fat_away": "-15",
+          "home_adv": 60.59487185093458
+        }
+      ],
+      "build_note": "updated 13 finals"
     }
   },
   "notes": {
