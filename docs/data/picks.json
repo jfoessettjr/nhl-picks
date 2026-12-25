@@ -1,20 +1,16 @@
 {
-  "generated_at": "2026-12-24T18:44:43.592405Z",
+  "generated_at": "2026-12-25T18:43:31.430956Z",
   "dates": [
-    "2026-12-24",
     "2026-12-25",
     "2026-12-26",
     "2026-12-27",
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
   ],
   "by_date": {
-    "2026-12-24": {
-      "picks": [],
-      "build_note": "updated 0 finals"
-    },
     "2026-12-25": {
       "picks": [],
       "build_note": "updated 0 finals"
@@ -441,6 +437,77 @@
           "fat_home": "+0",
           "fat_away": "+0",
           "home_adv": 54.561622740397006
+        }
+      ],
+      "build_note": "updated 0 finals"
+    },
+    "2027-01-01": {
+      "picks": [
+        {
+          "gamePk": 2026020654,
+          "home_name": "Pittsburgh",
+          "away_name": "Minnesota",
+          "home_elo": 1437.225191606735,
+          "away_elo": 1579.9555231049753,
+          "pick_name": "Minnesota",
+          "win_prob": 0.61132587306443,
+          "factors": "Road pick vs HomeAdv 50 + wOppAdj form +0/+0 + Rest +0/+0",
+          "why": {
+            "base": 0.665393426675916,
+            "home_ice_pp": -5.406755361148596,
+            "form_pp": -0.0,
+            "fatigue_pp": -0.0,
+            "final": 0.61132587306443
+          },
+          "form_home": "+0",
+          "form_away": "+0",
+          "fat_home": "+0",
+          "fat_away": "+0",
+          "home_adv": 49.55031128587805
+        },
+        {
+          "gamePk": 2026020652,
+          "home_name": "Anaheim",
+          "away_name": "New Jersey",
+          "home_elo": 1483.1920631147188,
+          "away_elo": 1609.5488003808177,
+          "pick_name": "New Jersey",
+          "win_prob": 0.5916271451593075,
+          "factors": "Road pick vs HomeAdv 50 + wOppAdj form +0/+0 + Rest +0/+0",
+          "why": {
+            "base": 0.648093289681338,
+            "home_ice_pp": -5.646614452203047,
+            "form_pp": -0.0,
+            "fatigue_pp": -0.0,
+            "final": 0.5916271451593075
+          },
+          "form_home": "+0",
+          "form_away": "+0",
+          "fat_home": "+0",
+          "fat_away": "+0",
+          "home_adv": 50.25794228920961
+        },
+        {
+          "gamePk": 2026020650,
+          "home_name": "Nashville",
+          "away_name": "Florida",
+          "home_elo": 1542.9638031728996,
+          "away_elo": 1541.7282868779898,
+          "pick_name": "Nashville",
+          "win_prob": 0.5579870536057139,
+          "factors": "HomeAdv 46 + wOppAdj form +0/+0 + Rest +0/+0",
+          "why": {
+            "base": 0.5015113368745303,
+            "home_ice_pp": 5.647571673118357,
+            "form_pp": 0.0,
+            "fatigue_pp": 0.0,
+            "final": 0.5579870536057139
+          },
+          "form_home": "+0",
+          "form_away": "+0",
+          "fat_home": "+0",
+          "fat_away": "+0",
+          "home_adv": 46.46612587914605
         }
       ],
       "build_note": "updated 0 finals"
